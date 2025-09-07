@@ -1,0 +1,9 @@
+title: KH2 - Autosave and Soft Reset
+originalAuthor: TopazTK
+description: Official-Style Autosave and Soft Reset at your fingertips!
+
+assets: 
+- name: dll/Autosave-SoftReset.dll
+  method: copy
+  source:
+    - name: dll/Autosave-SoftReset.dll
